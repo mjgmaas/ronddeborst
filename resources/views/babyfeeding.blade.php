@@ -146,13 +146,6 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Groep 13</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Februari</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">17 nov, 1 dec, 23 maart</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18:30</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Ittervoort</td>
-                            </tr>
-                            <tr>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Groep 14</td>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Feb-Maart</td>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">15 dec, 12 jan, 20 april</td>
@@ -181,17 +174,18 @@
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Born</td>
                             </tr>
                             <tr>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Groep 16</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Mei</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">2 maart, 30 maart, 20 juli</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18:30</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Ittervoort</td>
+                            </tr>
+                            <tr>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Groep WM-3</td>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Mei</td>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18 maart, 8 april, 29 juli</td>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18:30</td>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Born</td>
-                            </tr>                                                        <tr>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Groep 16</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Mei</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">2 maart, 30 maart, 20 juli</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18:30</td>
-                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Itervoort</td>
                             </tr>
 
                         </tbody>
