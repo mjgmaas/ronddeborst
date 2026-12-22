@@ -187,6 +187,20 @@
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18:30</td>
                                 <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Born</td>
                             </tr>
+                            <tr>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Groep 17</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Juni</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">12 april, 10 mei, 23 augustus</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18:30</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Ittervoort</td>
+                            </tr>
+                            <tr>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Groep 18</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Juli</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18 mei, 8 juni, 28 september</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">18:30</td>
+                                <td class="align-top border-b border-gray-300 py-2 px-1 sm:px-4">Ittervoort</td>
+                            </tr>
 
                         </tbody>
                         </table>
